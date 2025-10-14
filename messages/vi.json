@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "features": "Tính Năng",
+    "solutions": "Giải Pháp",
+    "pricing": "Bảng Giá",
+    "resources": "Tài Nguyên",
+    "login": "Đăng Nhập",
+    "signup": "Đăng Ký"
+  },
+  "hero": {
+    "title": "Hệ Thống CRM Tốt Nhất Cho Đại Lý Bảo Hiểm Nhân Thọ",
+    "subtitle": "Tối ưu hóa quy trình bán hàng, tự động hóa theo dõi khách hàng và chốt nhiều giao dịch hơn với 7XCRM - được xây dựng dành riêng cho các chuyên gia bảo hiểm nhân thọ tại Hoa Kỳ.",
+    "cta": "Dùng Thử Miễn Phí",
+    "watchDemo": "Xem Demo"
+  },
+  "common": {
+    "learnMore": "Tìm Hiểu Thêm",
+    "getStarted": "Bắt Đầu",
+    "bookDemo": "Đặt Lịch Demo",
+    "contactUs": "Liên Hệ",
+    "signUp": "Đăng Ký",
+    "signIn": "Đăng Nhập",
+    "darkMode": "Chế Độ Tối",
+    "lightMode": "Chế Độ Sáng",
+    "language": "Ngôn Ngữ"
+  },
+  "footer": {
+    "tagline": "Trao quyền cho các đại lý bảo hiểm nhân thọ với giải pháp CRM thông minh.",
+    "product": "Sản Phẩm",
+    "company": "Công Ty",
+    "support": "Hỗ Trợ",
+    "legal": "Pháp Lý",
+    "aboutUs": "Về Chúng Tôi",
+    "careers": "Tuyển Dụng",
+    "blog": "Blog",
+    "helpCenter": "Trung Tâm Trợ Giúp",
+    "documentation": "Tài Liệu",
+    "apiReference": "Tài Liệu API",
+    "privacyPolicy": "Chính Sách Bảo Mật",
+    "termsOfService": "Điều Khoản Dịch Vụ",
+    "copyright": "© 2024 7XCRM. Tất cả quyền được bảo lưu."
+  },
+  "features": {
+    "title": "Tính Năng Mạnh Mẽ Cho Đại Lý Bảo Hiểm",
+    "subtitle": "Mọi thứ bạn cần để quản lý doanh nghiệp bảo hiểm hiệu quả"
+  },
+  "solutions": {
+    "title": "Giải Pháp Tùy Chỉnh",
+    "subtitle": "Giải pháp CRM được thiết kế cho nhu cầu cụ thể của bạn"
+  },
+  "pricing": {
+    "title": "Bảng Giá Đơn Giản, Minh Bạch",
+    "subtitle": "Chọn gói phù hợp với doanh nghiệp của bạn"
+  },
+  "resources": {
+    "title": "Tài Nguyên & Học Tập",
+    "subtitle": "Hướng dẫn, bài học và thực hành tốt nhất"
+  }
+}
