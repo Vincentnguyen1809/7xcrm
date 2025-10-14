@@ -1,0 +1,97 @@
+{
+  "navigation": {
+    "home": "Trang chủ",
+    "features": "Tính năng",
+    "workflow": "Quy trình",
+    "blog": "Bài viết",
+    "contact": "Liên hệ",
+    "language": "Ngôn ngữ"
+  },
+  "hero": {
+    "eyebrow": "CRM all-in-one cho đại lý bảo hiểm nhân thọ",
+    "title": "Tăng doanh số, chuẩn hóa tuân thủ, chăm sóc khách hàng trọn vẹn",
+    "subtitle": "SevenX CRM kết nối thu lead, onboarding tư vấn viên, xử lý hồ sơ và phân tích hoa hồng để đội ngũ của bạn mở rộng nhanh chóng.",
+    "primaryCta": "Đặt lịch demo",
+    "secondaryCta": "Xem sản phẩm"
+  },
+  "logos": {
+    "title": "Được tin dùng bởi nhiều đại lý khu vực"
+  },
+  "features": {
+    "title": "Thiết kế cho nhà lãnh đạo phân phối hiện đại",
+    "description": "Trang bị cho marketing, tuyển dụng và dịch vụ hậu mãi bộ công cụ kết nối, linh hoạt theo từng hãng bảo hiểm.",
+    "items": [
+      {
+        "name": "Bảng điều hành doanh thu",
+        "description": "Dự báo sản lượng với dữ liệu carrier theo thời gian thực, theo dõi tier và phân tích chi trả đa kênh."
+      },
+      {
+        "name": "Hồ sơ tư vấn 360°",
+        "description": "Tập trung dữ liệu giấy phép, đào tạo, AML và hoa hồng, kèm cảnh báo tự động khi sắp đến hạn."
+      },
+      {
+        "name": "Tự động hóa hành trình",
+        "description": "Thiết kế luồng nuôi dưỡng đa ngôn ngữ, giao việc và nhắc nhở ngay khi mốc tiến độ bị trễ."
+      }
+    ]
+  },
+  "workflow": {
+    "title": "Kết nối toàn bộ vòng đời hợp đồng",
+    "steps": [
+      {
+        "name": "Thu thập & sàng lọc",
+        "description": "Landing page, phân bổ lead và chấm điểm thông minh giúp yêu cầu được xử lý đúng chuyên gia."
+      },
+      {
+        "name": "Onboard & cấp phép",
+        "description": "Biểu mẫu số, chữ ký điện tử và quy trình tuân thủ giúp tư vấn viên sẵn sàng mà không bối rối."
+      },
+      {
+        "name": "Tư vấn & chăm sóc",
+        "description": "Theo dõi y tế, ghi chú thẩm định, chăm sóc hợp đồng và công việc gia hạn trên một workspace."
+      },
+      {
+        "name": "Giữ chân & mở rộng",
+        "description": "Đo lường ROI chiến dịch, dự đoán nguy cơ mất hợp đồng và mở ra cơ hội bán chéo."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Sẵn sàng bứt phá năng suất tư vấn viên?",
+    "description": "Đặt lịch demo theo nhu cầu để khám phá cách SevenX CRM thích ứng với mô hình và cấu trúc của bạn.",
+    "button": "Đặt lịch ngay"
+  },
+  "contact": {
+    "title": "Kết nối với đội ngũ SevenX",
+    "description": "Hãy chia sẻ vài thông tin, chuyên gia khu vực sẽ liên hệ bạn trong vòng 24 giờ.",
+    "form": {
+      "name": "Họ và tên",
+      "email": "Email công việc",
+      "company": "Đại lý hoặc doanh nghiệp",
+      "phone": "Số điện thoại (không bắt buộc)",
+      "message": "Nhu cầu của bạn",
+      "honeypot": "Để trống trường này",
+      "submit": "Gửi yêu cầu",
+      "success": "Cảm ơn bạn! Chúng tôi sẽ liên hệ trong thời gian sớm nhất.",
+      "error": "Không thể gửi yêu cầu. Vui lòng thử lại sau.",
+      "invalidCaptcha": "Captcha không hợp lệ. Vui lòng thử lại.",
+      "spam": "Hệ thống phát hiện spam.",
+      "rateLimited": "Quá nhiều yêu cầu. Vui lòng chờ và gửi lại."
+    }
+  },
+  "blog": {
+    "title": "Góc kiến thức",
+    "readMore": "Xem thêm",
+    "back": "Quay lại bài viết"
+  },
+  "footer": {
+    "copyright": "© {year} SevenX CRM. Đã đăng ký bản quyền.",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản"
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "description": "Trang bạn truy cập có thể đã bị di chuyển hoặc không tồn tại.",
+    "cta": "Về trang chủ"
+  }
+}

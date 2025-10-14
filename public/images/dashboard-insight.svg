@@ -1,0 +1,37 @@
+<svg width="720" height="480" viewBox="0 0 720 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="480" rx="32" fill="url(#paint0_radial)"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(208 108) rotate(34.9) scale(612 482)">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </radialGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="80" y="72" width="560" height="120" rx="20" fill="white" fill-opacity="0.95"/>
+    <rect x="80" y="72" width="560" height="120" rx="20" stroke="#D6E3FF" stroke-width="1.5"/>
+    <circle cx="128" cy="132" r="20" fill="#2563EB" fill-opacity="0.15"/>
+    <path d="M128 118L134 132H122L128 118Z" fill="#2563EB"/>
+    <rect x="168" y="112" width="120" height="12" rx="6" fill="#1E293B" fill-opacity="0.8"/>
+    <rect x="168" y="134" width="220" height="10" rx="5" fill="#94A3B8" fill-opacity="0.6"/>
+    <rect x="168" y="154" width="160" height="10" rx="5" fill="#94A3B8" fill-opacity="0.4"/>
+    <rect x="420" y="112" width="140" height="28" rx="14" fill="#2563EB" fill-opacity="0.12"/>
+    <text x="430" y="131" fill="#1E293B" font-size="14" font-family="Inter, sans-serif">Status: Active</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="80" y="216" width="560" height="192" rx="20" fill="#0F172A" fill-opacity="0.65"/>
+    <rect x="80" y="216" width="560" height="192" rx="20" stroke="#334155" stroke-width="1.2"/>
+    <text x="112" y="260" fill="#E2E8F0" font-size="14" font-family="Inter, sans-serif">Policy pipeline</text>
+    <polyline points="120,328 200,284 280,344 360,268 440,312 520,252" fill="none" stroke="#38BDF8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="120,360 200,324 280,372 360,316 440,360 520,300" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+    <circle cx="200" cy="284" r="6" fill="#38BDF8"/>
+    <circle cx="360" cy="268" r="6" fill="#38BDF8"/>
+    <circle cx="520" cy="252" r="6" fill="#38BDF8"/>
+  </g>
+  <defs>
+    <filter id="shadow" x="40" y="40" width="640" height="360" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="20" result="effect1_foregroundBlur"/>
+    </filter>
+  </defs>
+</svg>
