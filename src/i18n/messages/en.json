@@ -1,0 +1,97 @@
+{
+  "navigation": {
+    "home": "Home",
+    "features": "Features",
+    "workflow": "Workflow",
+    "blog": "Insights",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "All-in-one CRM for life insurance agencies",
+    "title": "Grow production, stay compliant, delight every policyholder",
+    "subtitle": "SevenX CRM unifies lead capture, advisor onboarding, case servicing, and commission intelligence so your teams can scale with clarity.",
+    "primaryCta": "Book a demo",
+    "secondaryCta": "See product tour"
+  },
+  "logos": {
+    "title": "Trusted by leading regional agencies"
+  },
+  "features": {
+    "title": "Built for modern distribution leaders",
+    "description": "Equip your marketers, recruiters, and servicing teams with connected tools that adapt to every insurer and product line.",
+    "items": [
+      {
+        "name": "Revenue cockpit",
+        "description": "Forecast production with real-time carrier feeds, tier tracking, and payout analytics across channels."
+      },
+      {
+        "name": "Advisor 360° profile",
+        "description": "Centralize licensing, training, AML, and compensation data with automated alerts for renewals."
+      },
+      {
+        "name": "Journey automation",
+        "description": "Design multilingual nurture flows, assign tasks, and trigger reminders the moment milestones slip."
+      }
+    ]
+  },
+  "workflow": {
+    "title": "Connected across your full policy lifecycle",
+    "steps": [
+      {
+        "name": "Capture & qualify",
+        "description": "Landing pages, lead routing, and smart scoring ensure every inquiry meets the right specialist fast."
+      },
+      {
+        "name": "Onboard & license",
+        "description": "Digital forms, e-signatures, and compliance workflows accelerate advisor readiness with zero guesswork."
+      },
+      {
+        "name": "Advise & service",
+        "description": "Track medicals, underwriting notes, policy servicing, and renewal tasks in a single workspace."
+      },
+      {
+        "name": "Retain & grow",
+        "description": "Measure campaign ROI, predict lapses, and surface cross-sell opportunities before competitors do."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to transform advisor productivity?",
+    "description": "Schedule a tailored walkthrough and discover how SevenX CRM adapts to your hierarchy, carriers, and compliance model.",
+    "button": "Schedule my demo"
+  },
+  "contact": {
+    "title": "Talk with our team",
+    "description": "Share a few details and we will connect you with a regional specialist in under 24 hours.",
+    "form": {
+      "name": "Full name",
+      "email": "Work email",
+      "company": "Agency or company",
+      "phone": "Phone (optional)",
+      "message": "How can we help?",
+      "honeypot": "Leave this field empty",
+      "submit": "Submit request",
+      "success": "Thank you! Our team will contact you shortly.",
+      "error": "We could not submit your request. Please try again in a moment.",
+      "invalidCaptcha": "Captcha validation failed. Please try again.",
+      "spam": "Submission detected as spam.",
+      "rateLimited": "Too many requests. Please wait and resubmit."
+    }
+  },
+  "blog": {
+    "title": "Guides & insights",
+    "readMore": "Read more",
+    "back": "Back to insights"
+  },
+  "footer": {
+    "copyright": "© {year} SevenX CRM. All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for may have been moved or no longer exists.",
+    "cta": "Go home"
+  }
+}
