@@ -1,0 +1,110 @@
+{
+  "home": {
+    "hero": {
+      "headline": "CRM Tất Cả Trong Một Cho Bảo Hiểm Nhân Thọ",
+      "subtitle": "Được xây dựng cho các đại lý và agency muốn phát triển doanh nghiệp mà không cần sự phức tạp. Quản lý khách hàng tiềm năng, tự động hóa theo dõi và chốt nhiều giao dịch hơn—tất cả ở một nơi.",
+      "ctaPrimary": "Đặt Lịch Demo",
+      "ctaSecondary": "Xem Bảng Giá",
+      "trustBadge1": "Được tin dùng bởi 1,000+ đại lý",
+      "trustBadge2": "Sẵn sàng SOC 2 Type II",
+      "trustBadge3": "SLA 99.9% Uptime"
+    },
+    "problemSolution": {
+      "challengeTitle": "Thách Thức",
+      "solutionTitle": "Giải Pháp",
+      "problem1": "Dữ liệu phân tán trên nhiều công cụ và bảng tính",
+      "problem2": "Theo dõi thủ công bị bỏ lỡ",
+      "problem3": "Không có khả năng hiển thị pipeline và hiệu suất",
+      "solution1": "Nền tảng thống nhất với tất cả dữ liệu khách hàng ở một nơi",
+      "solution2": "Quy trình tự động nuôi dưỡng khách hàng tiềm năng",
+      "solution3": "Phân tích thời gian thực và thông tin hữu ích"
+    },
+    "features": {
+      "title": "Mọi Thứ Bạn Cần Để Phát Triển",
+      "subtitle": "Các tính năng mạnh mẽ được thiết kế đặc biệt cho chuyên gia bảo hiểm nhân thọ",
+      "marketingCrm": {
+        "title": "Marketing CRM",
+        "description": "Tập trung tất cả khách hàng tiềm năng và quan hệ khách hàng trong một hệ thống thông minh"
+      },
+      "chatInbox": {
+        "title": "Hộp Thư Chat",
+        "description": "Quản lý cuộc trò chuyện qua SMS, email và mạng xã hội từ một hộp thư thống nhất"
+      },
+      "adsManager": {
+        "title": "Quản Lý Quảng Cáo",
+        "description": "Tạo, triển khai và theo dõi chiến dịch marketing trên nhiều nền tảng"
+      },
+      "marketingAssistant": {
+        "title": "Trợ Lý Marketing",
+        "description": "Đề xuất được hỗ trợ bởi AI để tối ưu hóa chiến lược marketing của bạn"
+      },
+      "workflows": {
+        "title": "Quy Trình",
+        "description": "Tự động hóa các tác vụ lặp đi lặp lại và đảm bảo không bỏ lỡ khách hàng tiềm năng"
+      },
+      "analytics": {
+        "title": "Phân Tích",
+        "description": "Nhận thông tin hữu ích về pipeline bán hàng và hiệu suất chiến dịch"
+      }
+    },
+    "outcomes": {
+      "title": "Tạo Ra Kết Quả Thực Sự",
+      "subtitle": "Nhìn thấy cải thiện có thể đo lường trong hiệu suất kinh doanh của bạn",
+      "revenue": {
+        "title": "Tăng Doanh Thu",
+        "description": "Chốt nhiều giao dịch hơn với theo dõi và nuôi dưỡng khách hàng tốt hơn. Khách hàng của chúng tôi thấy mức tăng trung bình 37% trong tỷ lệ chuyển đổi."
+      },
+      "efficiency": {
+        "title": "Giảm Công Việc Bận Rộn",
+        "description": "Tự động hóa các tác vụ hành chính và dành nhiều thời gian hơn cho bán hàng. Tiết kiệm trung bình 10 giờ mỗi tuần cho công việc thủ công."
+      },
+      "focus": {
+        "title": "Tập Trung Vào Chuyên Môn",
+        "description": "Tận dụng kiến thức bảo hiểm của bạn trong khi chúng tôi xử lý marketing và vận hành. Làm những gì bạn làm tốt nhất."
+      }
+    },
+    "testimonials": {
+      "title": "Được Tin Dùng Bởi Những Người Xuất Sắc Nhất",
+      "subtitle": "Xem những gì các đại lý nói về 7xCRM",
+      "testimonial1": {
+        "quote": "Kể từ khi chuyển sang 7xCRM, tôi đã tăng gấp đôi cơ sở khách hàng và dành một nửa thời gian cho công việc hành chính. Chỉ riêng các tính năng tự động hóa đã có giá trị gấp 10 lần giá tiền.",
+        "author": "Sarah Johnson",
+        "role": "Đại Lý Độc Lập, CA"
+      },
+      "testimonial2": {
+        "quote": "Cuối cùng, một CRM thực sự hiểu kinh doanh bảo hiểm nhân thọ. Các tích hợp với nhà cung cấp và các tính năng tuân thủ mang lại cho tôi sự an tâm.",
+        "author": "Michael Chen",
+        "role": "Chủ Agency, TX"
+      },
+      "testimonial3": {
+        "quote": "Hộp thư chat đã thay đổi mọi thứ đối với tôi. Tôi có thể phản hồi khách hàng tiềm năng ngay lập tức bất kể họ liên hệ ở đâu. Thời gian phản hồi của tôi đã giảm từ hàng giờ xuống vài phút.",
+        "author": "Jennifer Martinez",
+        "role": "Đại Lý Cao Cấp, FL"
+      }
+    },
+    "logoCloud": {
+      "title": "Tích Hợp Với Các Nhà Cung Cấp Hàng Đầu",
+      "subtitle": "Kết nối liền mạch với các công cụ bạn đã sử dụng"
+    },
+    "integrations": {
+      "title": "Kết Nối Toàn Bộ Tech Stack Của Bạn",
+      "subtitle": "Tích hợp với các công cụ bạn đã sử dụng hoặc khám phá hệ sinh thái của chúng tôi",
+      "comingSoon": "Sắp Ra Mắt"
+    },
+    "security": {
+      "title": "Bảo Mật Cấp Doanh Nghiệp",
+      "subtitle": "Dữ liệu của bạn và thông tin khách hàng được bảo vệ bằng các biện pháp bảo mật hàng đầu trong ngành",
+      "soc2": "Sẵn sàng SOC 2 Type II",
+      "gdpr": "Tuân Thủ GDPR",
+      "encryption": "Mã Hóa 256-bit",
+      "backup": "Sao Lưu Hàng Ngày",
+      "disclaimer": "Mặc dù chúng tôi triển khai các phương pháp bảo mật tiêu chuẩn ngành, không có hệ thống nào có thể đảm bảo bảo mật tuyệt đối. Chúng tôi liên tục giám sát và cải thiện các biện pháp bảo mật để bảo vệ dữ liệu của bạn."
+    },
+    "finalCta": {
+      "title": "Sẵn Sàng Chuyển Đổi Doanh Số Của Bạn?",
+      "subtitle": "Tham gia cùng hàng nghìn đại lý đang chốt nhiều giao dịch hơn và làm việc thông minh hơn",
+      "cta": "Bắt Đầu Ngay Hôm Nay",
+      "note": "Không cần thẻ tín dụng • Dùng thử miễn phí 14 ngày"
+    }
+  }
+}

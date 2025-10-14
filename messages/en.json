@@ -1,0 +1,110 @@
+{
+  "home": {
+    "hero": {
+      "headline": "All-in-one CRM for Life Insurance",
+      "subtitle": "Built for agents and agencies who want to grow their business without the complexity. Manage leads, automate follow-ups, and close more deals—all in one place.",
+      "ctaPrimary": "Book a Demo",
+      "ctaSecondary": "See Pricing",
+      "trustBadge1": "Trusted by 1,000+ agents",
+      "trustBadge2": "SOC 2 Type II Ready",
+      "trustBadge3": "99.9% Uptime SLA"
+    },
+    "problemSolution": {
+      "challengeTitle": "The Challenge",
+      "solutionTitle": "The Solution",
+      "problem1": "Scattered data across multiple tools and spreadsheets",
+      "problem2": "Manual follow-ups that fall through the cracks",
+      "problem3": "No visibility into pipeline and performance",
+      "solution1": "Unified platform with all client data in one place",
+      "solution2": "Automated workflows that nurture leads automatically",
+      "solution3": "Real-time analytics and actionable insights"
+    },
+    "features": {
+      "title": "Everything You Need to Grow",
+      "subtitle": "Powerful features designed specifically for life insurance professionals",
+      "marketingCrm": {
+        "title": "Marketing CRM",
+        "description": "Centralize all your leads and client relationships in one intelligent system"
+      },
+      "chatInbox": {
+        "title": "Chat Inbox",
+        "description": "Manage conversations across SMS, email, and social media from one unified inbox"
+      },
+      "adsManager": {
+        "title": "Ads Manager",
+        "description": "Create, launch, and track marketing campaigns across multiple platforms"
+      },
+      "marketingAssistant": {
+        "title": "Marketing Assistant",
+        "description": "AI-powered recommendations to optimize your marketing strategy"
+      },
+      "workflows": {
+        "title": "Workflows",
+        "description": "Automate repetitive tasks and ensure no lead falls through the cracks"
+      },
+      "analytics": {
+        "title": "Analytics",
+        "description": "Get actionable insights into your sales pipeline and campaign performance"
+      }
+    },
+    "outcomes": {
+      "title": "Drive Real Results",
+      "subtitle": "See measurable improvements in your business performance",
+      "revenue": {
+        "title": "Increase Revenue",
+        "description": "Close more deals with better follow-up and lead nurturing. Our customers see an average 37% increase in conversion rates."
+      },
+      "efficiency": {
+        "title": "Reduce Busywork",
+        "description": "Automate administrative tasks and spend more time selling. Save an average of 10 hours per week on manual work."
+      },
+      "focus": {
+        "title": "Focus on Expertise",
+        "description": "Leverage your insurance knowledge while we handle the marketing and operations. Do what you do best."
+      }
+    },
+    "testimonials": {
+      "title": "Trusted by Top Performers",
+      "subtitle": "See what agents are saying about 7xCRM",
+      "testimonial1": {
+        "quote": "Since switching to 7xCRM, I've doubled my client base and spend half the time on admin work. The automation features alone are worth 10x the price.",
+        "author": "Sarah Johnson",
+        "role": "Independent Agent, CA"
+      },
+      "testimonial2": {
+        "quote": "Finally, a CRM that actually understands the life insurance business. The integrations with carriers and the compliance features give me peace of mind.",
+        "author": "Michael Chen",
+        "role": "Agency Owner, TX"
+      },
+      "testimonial3": {
+        "quote": "The chat inbox changed everything for me. I can respond to leads instantly no matter where they reach out. My response time went from hours to minutes.",
+        "author": "Jennifer Martinez",
+        "role": "Senior Agent, FL"
+      }
+    },
+    "logoCloud": {
+      "title": "Integrated with Leading Carriers",
+      "subtitle": "Seamless connections to the tools you already use"
+    },
+    "integrations": {
+      "title": "Connect Your Entire Tech Stack",
+      "subtitle": "Integrate with the tools you already use, or explore our ecosystem",
+      "comingSoon": "Coming Soon"
+    },
+    "security": {
+      "title": "Enterprise-Grade Security",
+      "subtitle": "Your data and your clients' information are protected with industry-leading security measures",
+      "soc2": "SOC 2 Type II Ready",
+      "gdpr": "GDPR Compliant",
+      "encryption": "256-bit Encryption",
+      "backup": "Daily Backups",
+      "disclaimer": "While we implement industry-standard security practices, no system can guarantee absolute security. We continuously monitor and improve our security measures to protect your data."
+    },
+    "finalCta": {
+      "title": "Ready to Transform Your Sales?",
+      "subtitle": "Join thousands of agents who are closing more deals and working smarter",
+      "cta": "Get Started Today",
+      "note": "No credit card required • 14-day free trial"
+    }
+  }
+}
