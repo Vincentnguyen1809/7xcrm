@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "features": "Features",
+    "solutions": "Solutions",
+    "pricing": "Pricing",
+    "resources": "Resources",
+    "login": "Login",
+    "signup": "Sign Up"
+  },
+  "hero": {
+    "title": "The Ultimate CRM for Life Insurance Agents",
+    "subtitle": "Streamline your sales pipeline, automate follow-ups, and close more deals with 7XCRM - built specifically for life insurance professionals in the US.",
+    "cta": "Start Free Trial",
+    "watchDemo": "Watch Demo"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "bookDemo": "Book a Demo",
+    "contactUs": "Contact Us",
+    "signUp": "Sign Up",
+    "signIn": "Sign In",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "language": "Language"
+  },
+  "footer": {
+    "tagline": "Empowering life insurance agents with smart CRM solutions.",
+    "product": "Product",
+    "company": "Company",
+    "support": "Support",
+    "legal": "Legal",
+    "aboutUs": "About Us",
+    "careers": "Careers",
+    "blog": "Blog",
+    "helpCenter": "Help Center",
+    "documentation": "Documentation",
+    "apiReference": "API Reference",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "copyright": "© 2024 7XCRM. All rights reserved."
+  },
+  "features": {
+    "title": "Powerful Features for Insurance Agents",
+    "subtitle": "Everything you need to manage your insurance business efficiently"
+  },
+  "solutions": {
+    "title": "Tailored Solutions",
+    "subtitle": "CRM solutions designed for your specific needs"
+  },
+  "pricing": {
+    "title": "Simple, Transparent Pricing",
+    "subtitle": "Choose the plan that's right for your business"
+  },
+  "resources": {
+    "title": "Resources & Learning",
+    "subtitle": "Guides, tutorials, and best practices"
+  }
+}
